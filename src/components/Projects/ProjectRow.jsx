@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 
 export default function ProjectRow({ project, index }) {
-  const { title, tags, liveUrl, sourceUrl, featured } = project;
+  const { title, liveUrl, sourceUrl, featured } = project;
 
   return (
     <motion.div
@@ -20,11 +20,6 @@ export default function ProjectRow({ project, index }) {
       <div className="project-row__title">
         {featured && <span className="project-row__featured-dot" title="Featured" />}
         {title}
-      </div>
-
-      {/* Tags */}
-      <div className="project-row__tags">
-        {tags.map(t => <span key={t} className="chip">{t}</span>)}
       </div>
 
       {/* Links */}

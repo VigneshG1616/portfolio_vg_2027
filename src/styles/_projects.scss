@@ -17,7 +17,7 @@
 
   &__list-header {
     display: grid;
-    grid-template-columns: 3.2rem 1fr 1fr 6.4rem;
+    grid-template-columns: 3.2rem 1fr 6.4rem;
     gap: 1.6rem;
     padding: 1rem 2.4rem;
     background: var(--bg-3);
@@ -41,7 +41,7 @@
 // ─── Individual project row ───────────────────────────────────────────────────
 .project-row {
   display: grid;
-  grid-template-columns: 3.2rem 1fr 1fr 6.4rem;
+  grid-template-columns: 3.2rem 1fr 6.4rem;
   gap: 1.6rem;
   align-items: center;
   padding: 2rem 2.4rem;
@@ -52,8 +52,7 @@
   @include bp(sm) {
     grid-template-columns: 1fr auto;
     grid-template-areas:
-      "title  links"
-      "tags   links";
+      "title links";
     gap: .6rem;
     padding: 2rem 1.6rem;
   }
@@ -93,14 +92,6 @@
     border-radius: 50%;
     background: var(--accent);
     flex-shrink: 0;
-  }
-
-  &__tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: .4rem;
-
-    @include bp(sm) { grid-area: tags; }
   }
 
   &__links {
