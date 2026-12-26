@@ -1,4 +1,4 @@
-# portfolio_try_new_minimalist
+# portfolio
 
 Minimalist flat portfolio for Vignesh G — MERN Stack Senior Web Developer.
 
