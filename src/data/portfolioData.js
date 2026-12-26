@@ -1,8 +1,8 @@
 // ─── Navigation ──────────────────────────────────────────────────────────────
 export const navLinks = [
-  { label: 'About',    href: '#about'    },
+  { label: 'About', href: '#about' },
   { label: 'Projects', href: '#projects' },
-  { label: 'Contact',  href: '#contact'  },
+  { label: 'Contact', href: '#contact' },
 ];
 
 // ─── Hero ─────────────────────────────────────────────────────────────────────
@@ -13,9 +13,9 @@ export const heroData = {
   bio: "I build fast, scalable web applications and AI-powered products — from React frontends and Node.js APIs to LLM integrations and intelligent workflows. Self-taught, building for the web since 2019.",
   resumeUrl: '/assets/resume_vignesh_g_26.pdf',
   meta: [
-    { label: 'Based in',  value: 'India' },
-    { label: 'Stack',     value: 'MERN + PHP' },
-    { label: 'Available', value: 'Freelance / Full-time' },
+    { label: 'Based in', value: 'India' },
+    { label: 'Stack', value: 'MERN + AI' },
+    { label: 'Availability', value: 'Freelance / Full-time' },
   ],
 };
 
@@ -23,9 +23,9 @@ export const heroData = {
 export const aboutData = {
   img: '/assets/vignesh_mern_ai_dev.jpg',
   paragraphs: [
-    "I'm a self-taught developer who walked away from Aeronautical Engineering and fell in love with the web. My stack is JavaScript all the way — React on the front, Node + Express on the back, MongoDB and Firebase for data.",
-    "I also work extensively in PHP / MySQL environments (Laravel-adjacent, vanilla MVC) and have shipped production-grade apps across both stacks. I care about clean code, good performance, and things that actually work.",
-    "When I'm not coding: macro photography, graphic design, home fitness, and occasionally prompt-engineering my way into something fun.",
+    "My journey into development started after Aeronautical Engineering, when I discovered my passion for building things for the web. Since 2019, I've been working with JavaScript, React, Node.js, and the wider MERN ecosystem to turn ideas into working products.",
+    "I'm equally interested in AI-powered applications, LLM integrations, and intelligent automation. I've also spent considerable time working with PHP, MySQL, and MVC-based applications.",
+    "Away from the screen, I'm into macro photography, graphic design, fitness, and exploring new AI possibilities."
   ],
   quote: "Do what you love. Love what you do. Balance is the rest.",
   skillsByCategory: [
@@ -40,6 +40,10 @@ export const aboutData = {
     {
       category: 'Database',
       skills: ['MongoDB', 'MySQL', 'MariaDB', 'Firebase', 'Firestore'],
+    },
+    {
+      category: 'AI & Integrations',
+      skills: ['LLM Integration', 'OpenAI API', 'AI Application Development', 'Prompt Engineering', 'AI Workflows'],
     },
     {
       category: 'Tools',
@@ -117,13 +121,13 @@ export const contactData = {
   heading: "Let's build something.",
   sub: "Open to freelance projects, full-time roles, and interesting collaborations. I respond within 24 hours.",
   email: 'vigneshg1616@gmail.com',
-  phones: ['+91 973 843 4916', '+91 776 026 7416'],
+  phones: ['+91 973 843 4916'],
 };
 
 // ─── Social / Footer ──────────────────────────────────────────────────────────
 export const socialLinks = [
-  { id: 'github',   icon: 'fa-brands fa-github',   url: 'https://github.com/VigneshG1616',                       label: 'GitHub'   },
-  { id: 'linkedin', icon: 'fa-brands fa-linkedin',  url: 'https://www.linkedin.com/in/vignesh-g-0023aa116/',      label: 'LinkedIn' },
-  { id: 'twitter',  icon: 'fa-brands fa-x-twitter', url: 'https://twitter.com/VigneshGopal16',                    label: 'X'        },
-  { id: 'facebook', icon: 'fa-brands fa-facebook',  url: 'https://www.facebook.com/vignesh.gopal.73/about',       label: 'Facebook' },
+  { id: 'github', icon: 'fa-brands fa-github', url: 'https://github.com/VigneshG1616', label: 'GitHub' },
+  { id: 'linkedin', icon: 'fa-brands fa-linkedin', url: 'https://www.linkedin.com/in/vignesh-g-0023aa116/', label: 'LinkedIn' },
+  { id: 'twitter', icon: 'fa-brands fa-x-twitter', url: 'https://twitter.com/VigneshGopal16', label: 'X' },
+  { id: 'facebook', icon: 'fa-brands fa-facebook', url: 'https://www.facebook.com/vignesh.gopal.73/about', label: 'Facebook' },
 ];
