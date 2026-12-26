@@ -40,7 +40,6 @@ export default function Projects() {
           <div className="projects__list-header">
             <span className="projects__th">#</span>
             <span className="projects__th">Project</span>
-            <span className="projects__th">Stack</span>
             <span className="projects__th">Links</span>
           </div>
 
