@@ -2,10 +2,10 @@ import { motion } from 'framer-motion';
 import { aboutData } from '../../data/portfolioData';
 
 const fadeUp = (delay = 0) => ({
-  initial:     { opacity: 0, y: 24 },
-  whileInView: { opacity: 1, y: 0  },
-  viewport:    { once: true, margin: '-60px' },
-  transition:  { duration: 0.55, ease: [0.4, 0, 0.2, 1], delay },
+  initial: { opacity: 0, y: 24 },
+  whileInView: { opacity: 1, y: 0 },
+  viewport: { once: true, margin: '-60px' },
+  transition: { duration: 0.55, ease: [0.4, 0, 0.2, 1], delay },
 });
 
 export default function About() {
@@ -22,12 +22,20 @@ export default function About() {
         <div className="about__grid">
           {/* Image column */}
           <motion.div className="about__photo-col" {...fadeUp(0.1)}>
-            <div className="about__img-wrap" data-label="Vignesh G — MERN Stack">
+            <div className="about__img-wrap" data-label="Vignesh G — MERN Stack + AI">
               <img src={img} alt="Vignesh G" loading="lazy" />
             </div>
             {/* Top skills preview */}
             <div className="about__stack-preview">
-              {['React', 'Node.js', 'MongoDB', 'Express', 'Next.js'].map(s => (
+              {[
+                "React",
+                "Next.js",
+                "Node.js",
+                "Express.js",
+                "MongoDB",
+                "Firebase",
+                "AI / LLMs"
+              ].map(s => (
                 <span key={s} className="chip chip--accent">{s}</span>
               ))}
             </div>
